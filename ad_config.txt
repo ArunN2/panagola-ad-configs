@@ -1,6 +1,47 @@
-VERSION=1
-BASE_URL=https://cdn.jsdelivr.net/gh/arunn2/panagola-configs@main/ads/
+# Format: adKey | imageName | appName | flags | listMode [| customUrl]
+# Prefix any line with # to pause/hide an ad (even if its .png is bundled in assets/ads/)
 
-# DEL | adKey
-# UPD | adKey | [imageName] | [imageUrl] | [appName] | [flags] | [TOP|MIX|LOW]
-# NEW | adKey | imageName   | [imageUrl] | appName   | flags   | [TOP|MIX|LOW]
+# --- APPS (TOP) ---
+com.panagola.app.tictactoecalendar|exit_habit_calendar.png|Habit Calendar|A|TOP
+com.panagola.app.worldclock|exit_world_clock.png|World Clock|A|TOP
+com.panagola.app.notepad|exit_notepad.png|Simple Notepad|A|TOP
+com.panagola.app.shopcalc|exit_shopcalc.png|Shop Calc|A|TOP
+com.panagola.app.iwebvrtrial|exit_iwebvr.png|VR Web Video Viewer|A|TOP
+com.panagola.app.ishow|exit_ishow.png|Digital Photo Frame|A|TOP
+com.panagola.app.izoom|exit_zoom.png|Zoom Web Browser|A|TOP
+com.panagola.app.textviewer|exit_text_viewer.png|Text Viewer|A|TOP
+com.panagola.app.puja|exit_puja.png|Mobile Puja App|AIR|TOP
+
+# --- APPS (MIX & LOW) ---
+com.panagola.app.om|exit_om.png|Om Meditation|A|MIX
+com.panagola.app.chakra|exit_chakra.png|Chakra Meditation|A|MIX
+com.panagola.app.cash|exit_cash_counter.png|Cash Counter|A|MIX
+com.panagola.app.safenotes|exit_safe_notes.png|Private Notes Keeper|A|MIX
+com.panagola.app.iphotovr|exit_iphotovr.png|VR Photo Slideshow|A|LOW
+com.panagola.app.iplay|exit_iplay.png|VR Video Player|A|LOW
+com.panagola.app.digitalclock|exit_digital_clock.png|Digital Clock|A|LOW
+
+# --- GAMES (TOP & ALL) ---
+com.panagola.game.wordict|exit_wordict.png|Wordict|G|TOP
+com.panagola.game.jumblefree|exit_anagram.png|Anagram Puzzle|G|TOP
+com.panagola.game.imarblefree|exit_imarble.png|Marble Solitaire|G|TOP
+com.panagola.game.arrangefree|exit_islide.png|Slide Puzzle|G|TOP
+com.panagola.game.shapepuzzle|exit_shape_puzzle.png|Square Tangram|G|TOP
+com.panagola.game.sudoku_2|exit_sudoku_2.png|Sudoku Unlimited|G|TOP
+com.panagola.game.worldmappuzzle|exit_world_map_puzzle.png|World Map Puzzle|G|ALL
+com.panagola.game.mappuzzleusa|exit_usa_map_puzzle.png|USA Map Puzzle|G|TOP
+com.panagola.game.mappuzzleindia|exit_india_map_puzzle.png|India Map Puzzle|GI|ALL
+com.panagola.game.hindujigsaw|exit_hindu_god_puzzle.png|Hindu Jigsaw Puzzle|GIR|TOP
+
+# --- GAMES (MIX & LOW) ---
+com.panagola.game.arrows|exit_arrows.png|Arrows Unlimited|G|MIX
+com.panagola.game.pictris|exit_pictris.png|Photo Puzzle|G|MIX
+com.panagola.game.sudoku|exit_sudoku.png|Sudoku Unlimited|G|LOW
+com.panagola.game.puzzle2048|exit_2048.png|2048 Puzzle|G|LOW
+com.panagola.game.placeit|exit_placeit.png|Block Puzzle|G|LOW
+com.panagola.game.mappuzzleasia|exit_asia_map_puzzle.png|Asia Map Puzzle|G|LOW
+com.panagola.game.mappuzzleamerica|exit_america_map_puzzle.png|America Map Puzzle|G|LOW
+com.panagola.game.mappuzzleeurope|exit_europe_map_puzzle.png|Europe Map Puzzle|G|LOW
+com.panagola.game.mappuzzleafrica|exit_africa_map_puzzle.png|Africa Map Puzzle|G|LOW
+com.panagola.game.mappuzzlemiddleeast|exit_middle_east_map_puzzle.png|Middle East Map Puzzle|G|LOW
+com.panagola.game.mappuzzleoceania|exit_oceania_map_puzzle.png|Oceania Map Puzzle|G|LOW
